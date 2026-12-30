@@ -1,0 +1,58 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		BF3D0AF04D518EDC0BFA98FE = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Api.swift"; sourceTree = "<group>";};
+		E5119DA3D013B5E27BD4CF49 = {isa = PBXBuildFile; fileRef = BF3D0AF04D518EDC0BFA98FE;};
+		501D96EBAA798A26CE6E4A15 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App+Admin.swift"; sourceTree = "<group>";};
+		1CA1A487DFC6ACCCF09F9092 = {isa = PBXBuildFile; fileRef = 501D96EBAA798A26CE6E4A15;};
+		22C96E747A21975E1701DB80 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App+Chat.swift"; sourceTree = "<group>";};
+		E2FC3462C89D5F7A5C772F1A = {isa = PBXBuildFile; fileRef = 22C96E747A21975E1701DB80;};
+		E1B974E90EB226266FB5B674 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App+Informes.swift"; sourceTree = "<group>";};
+		F741744DCBE7B89075EC008C = {isa = PBXBuildFile; fileRef = E1B974E90EB226266FB5B674;};
+		06E7D4126E795A26F2E19A27 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App+Inicio.swift"; sourceTree = "<group>";};
+		57FF981185DE984C7A68DB55 = {isa = PBXBuildFile; fileRef = 06E7D4126E795A26F2E19A27;};
+		48A1035C32637D3356050498 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App+Puerta.swift"; sourceTree = "<group>";};
+		1AA1F27A195045C147D1DFBD = {isa = PBXBuildFile; fileRef = 48A1035C32637D3356050498;};
+		D3B825974447B8FE429B57EA = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App+Venta.swift"; sourceTree = "<group>";};
+		3288DEFBFB3F5BAB42669B16 = {isa = PBXBuildFile; fileRef = D3B825974447B8FE429B57EA;};
+		3D699281FB7A634F4C5B5CE9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App.swift"; sourceTree = "<group>";};
+		93F8645D71FD036A64281554 = {isa = PBXBuildFile; fileRef = 3D699281FB7A634F4C5B5CE9;};
+		6CA536D9738E93CEE90382BA = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Cola.swift"; sourceTree = "<group>";};
+		0687BADC473DD849F716B6B6 = {isa = PBXBuildFile; fileRef = 6CA536D9738E93CEE90382BA;};
+		2D981FADFB4FEBB2C3A68A37 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Pantalla.swift"; sourceTree = "<group>";};
+		3A805181662649B7C670F15E = {isa = PBXBuildFile; fileRef = 2D981FADFB4FEBB2C3A68A37;};
+		E09813A5231AF7DECEAF6426 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Aparato.swift"; sourceTree = "<group>";};
+		7AC857BF4E698DE556517CFF = {isa = PBXBuildFile; fileRef = E09813A5231AF7DECEAF6426;};
+		B1A5413804B56F833B257FB8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BesosEquipoApp.swift"; sourceTree = "<group>";};
+		3A5A00301BAE823801B1C177 = {isa = PBXBuildFile; fileRef = B1A5413804B56F833B257FB8;};
+		3417CF5AE5C2C532A077B826 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Escaner.swift"; sourceTree = "<group>";};
+		D1EC54B9FC2A76E519D4F1A0 = {isa = PBXBuildFile; fileRef = 3417CF5AE5C2C532A077B826;};
+		B4288C96763FBD9BB45E1D05 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Vista.swift"; sourceTree = "<group>";};
+		BA5A9B55B7775991218618FE = {isa = PBXBuildFile; fileRef = B4288C96763FBD9BB45E1D05;};
+		E34671B84360ABBFBBB0C5D2 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>";};
+		133B12721E511AF079783C68 = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "BesosEquipo.entitlements"; sourceTree = "<group>";};
+		D40126822D0756BB2C22C0E3 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>";};
+		6EEEE39B1AB4355FA617C29C = {isa = PBXBuildFile; fileRef = D40126822D0756BB2C22C0E3;};
+		286E18EE6617BEAF7CFD0CB7 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BesosEquipo.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		03DB46C73F88965E884F9832 = {isa = PBXGroup; children = (BF3D0AF04D518EDC0BFA98FE, 501D96EBAA798A26CE6E4A15, 22C96E747A21975E1701DB80, E1B974E90EB226266FB5B674, 06E7D4126E795A26F2E19A27, 48A1035C32637D3356050498, D3B825974447B8FE429B57EA, 3D699281FB7A634F4C5B5CE9, 6CA536D9738E93CEE90382BA, 2D981FADFB4FEBB2C3A68A37, ); path = Nucleo; sourceTree = "<group>";};
+		35E6C6A052C95544B07E9E38 = {isa = PBXGroup; children = (E09813A5231AF7DECEAF6426, B1A5413804B56F833B257FB8, 3417CF5AE5C2C532A077B826, B4288C96763FBD9BB45E1D05, E34671B84360ABBFBBB0C5D2, 133B12721E511AF079783C68, D40126822D0756BB2C22C0E3, ); path = iOS; sourceTree = "<group>";};
+		30BAE363BF904CFF4BA52B3A = {isa = PBXGroup; children = (03DB46C73F88965E884F9832, 35E6C6A052C95544B07E9E38, ); path = BesosEquipo; sourceTree = "<group>";};
+		F87B31BE2C4B238BF80EA2C2 = {isa = PBXGroup; children = (286E18EE6617BEAF7CFD0CB7, ); name = Products; sourceTree = "<group>";};
+		CA54CBC34A4C01763B30D18F = {isa = PBXGroup; children = (30BAE363BF904CFF4BA52B3A, F87B31BE2C4B238BF80EA2C2, );  sourceTree = "<group>";};
+		DA64716C747A62AA437DCD95 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (E5119DA3D013B5E27BD4CF49, 1CA1A487DFC6ACCCF09F9092, E2FC3462C89D5F7A5C772F1A, F741744DCBE7B89075EC008C, 57FF981185DE984C7A68DB55, 1AA1F27A195045C147D1DFBD, 3288DEFBFB3F5BAB42669B16, 93F8645D71FD036A64281554, 0687BADC473DD849F716B6B6, 3A805181662649B7C670F15E, 7AC857BF4E698DE556517CFF, 3A5A00301BAE823801B1C177, D1EC54B9FC2A76E519D4F1A0, BA5A9B55B7775991218618FE, ); runOnlyForDeploymentPostprocessing = 0;};
+		3FDF72B9CCAE23AD4FB99074 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (6EEEE39B1AB4355FA617C29C, ); runOnlyForDeploymentPostprocessing = 0;};
+		5E8ECA15390F3DD293D4287F = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		42AEFBAE01D2DFD981F7DA7D = {isa = PBXNativeTarget; buildConfigurationList = AA15E16F206652E11F30265F; buildPhases = (DA64716C747A62AA437DCD95, 5E8ECA15390F3DD293D4287F, 3FDF72B9CCAE23AD4FB99074, ); buildRules = (); dependencies = (); name = BesosEquipo; productName = BesosEquipo; productReference = 286E18EE6617BEAF7CFD0CB7; productType = "com.apple.product-type.application";};
+		7B6581EE30595C57D6133265 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; }; buildConfigurationList = 827BFF744E666F16D014CE43; compatibilityVersion = "Xcode 14.0"; developmentRegion = es; hasScannedForEncodings = 0; knownRegions = (es, en, Base, ); mainGroup = CA54CBC34A4C01763B30D18F; productRefGroup = F87B31BE2C4B238BF80EA2C2; projectDirPath = ""; projectRoot = ""; targets = (42AEFBAE01D2DFD981F7DA7D, );};
+		F5AAE70FBC8B358D345B9A12 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ONLY_ACTIVE_ARCH = YES; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; }; name = Debug;};
+		D8659F7E6A1D5A7796C00E2F = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.besoscanalla.equipo; INFOPLIST_FILE = BesosEquipo/iOS/Info.plist; GENERATE_INFOPLIST_FILE = NO; CODE_SIGN_ENTITLEMENTS = BesosEquipo/iOS/BesosEquipo.entitlements; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 3.24; TARGETED_DEVICE_FAMILY = "1,2"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", ); }; name = Debug;};
+		E1D3F11F110899178157E674 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; SWIFT_VERSION = 5.0; CLANG_ENABLE_MODULES = YES; ALWAYS_SEARCH_USER_PATHS = NO; SWIFT_COMPILATION_MODE = wholemodule; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; VALIDATE_PRODUCT = YES; }; name = Release;};
+		F36C87AE5B0F5F82C3A0396C = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = "$(TARGET_NAME)"; PRODUCT_BUNDLE_IDENTIFIER = com.besoscanalla.equipo; INFOPLIST_FILE = BesosEquipo/iOS/Info.plist; GENERATE_INFOPLIST_FILE = NO; CODE_SIGN_ENTITLEMENTS = BesosEquipo/iOS/BesosEquipo.entitlements; CODE_SIGN_STYLE = Automatic; DEVELOPMENT_TEAM = ""; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 3.24; TARGETED_DEVICE_FAMILY = "1,2"; ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", ); }; name = Release;};
+		827BFF744E666F16D014CE43 = {isa = XCConfigurationList; buildConfigurations = (F5AAE70FBC8B358D345B9A12, E1D3F11F110899178157E674, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		AA15E16F206652E11F30265F = {isa = XCConfigurationList; buildConfigurations = (D8659F7E6A1D5A7796C00E2F, F36C87AE5B0F5F82C3A0396C, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+	};
+	rootObject = 7B6581EE30595C57D6133265;
+}
